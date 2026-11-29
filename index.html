@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VPX Restaurant — Burger & Grill · Gaziantep</title>
+  <meta name="description" content="VPX Restaurant — Gaziantep Şehitkamil'de ateşte pişen burger ve grill lezzetleri. Mangalın közünden gelen gerçek tat. Online menü ve masa rezervasyonu." />
+  <meta name="theme-color" content="#0a0807" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="VPX Restaurant — Burger & Grill" />
+  <meta property="og:description" content="Ateşin diliyle pişen burger ve grill. Gaziantep Şehitkamil." />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:image" content="assets/img/hero.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a0807'/><text x='50' y='72' font-size='62' font-family='Arial' font-weight='900' fill='%23ff5a1f' text-anchor='middle'>V</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Grain + ember vignette overlays -->
+  <div class="fx-grain" aria-hidden="true"></div>
+  <div class="fx-vignette" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo" aria-label="VPX Restaurant ana sayfa">
+      <span class="logo-mark">VPX</span>
+      <span class="logo-sub">RESTAURANT</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Ana menü">
+      <a href="#menu">Menü</a>
+      <a href="#story">Hikâye</a>
+      <a href="#gallery">Galeri</a>
+      <a href="#visit">İletişim</a>
+    </nav>
+
+    <a href="#reserve" class="btn btn--pill nav__cta" data-magnetic>
+      <span>Rezervasyon</span>
+      <span class="btn__icon" aria-hidden="true">↗</span>
+    </a>
+
+    <button class="nav__burger" id="burger" aria-label="Menüyü aç" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile fullscreen menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__links">
+      <a href="#menu" data-mm>Menü</a>
+      <a href="#story" data-mm>Hikâye</a>
+      <a href="#gallery" data-mm>Galeri</a>
+      <a href="#visit" data-mm>İletişim</a>
+      <a href="#reserve" data-mm class="mobile-menu__cta">Rezervasyon ↗</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="tel:+905321112233">0532 111 22 33</a>
+      <a href="https://instagram.com/vpxrestaurant" target="_blank" rel="noopener">@vpxrestaurant</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/img/hero.jpg" alt="" class="hero__img" />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="hero__ghost" aria-hidden="true">VPX</div>
+
+      <div class="hero__content">
+        <p class="eyebrow" data-reveal>
+          <span class="dot"></span> Gaziantep · Şehitkamil
+        </p>
+        <h1 class="hero__title">
+          <span class="line" data-reveal>ATEŞİN</span>
+          <span class="line line--accent" data-reveal>DİLİYLE</span>
+          <span class="line" data-reveal>PİŞEN LEZZET</span>
+        </h1>
+        <p class="hero__sub" data-reveal>
+          Közün üzerinde mühürlenen köfteler, taze brioche ekmek, kendi
+          mutfağımızda hazırlanan soslar. Burger ve grill, olması gerektiği gibi.
+        </p>
+        <div class="hero__cta" data-reveal>
+          <a href="#reserve" class="btn btn--solid" data-magnetic>
+            <span>Masa Ayırt</span>
+            <span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
+          <a href="menu.html" class="btn btn--ghost">Menüyü Gör</a>
+        </div>
+      </div>
+
+      <a href="#story" class="hero__scroll" aria-label="Aşağı kaydır">
+        <span>KAYDIR</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>BURGER</span><span class="sep">●</span>
+        <span>MANGAL</span><span class="sep">●</span>
+        <span>GRILL</span><span class="sep">●</span>
+        <span>KÖZ ATEŞİ</span><span class="sep">●</span>
+        <span>VPX RESTAURANT</span><span class="sep">●</span>
+        <span>BURGER</span><span class="sep">●</span>
+        <span>MANGAL</span><span class="sep">●</span>
+        <span>GRILL</span><span class="sep">●</span>
+        <span>KÖZ ATEŞİ</span><span class="sep">●</span>
+        <span>VPX RESTAURANT</span><span class="sep">●</span>
+      </div>
+    </div>
+
+    <!-- ============ STORY ============ -->
+    <section class="story" id="story">
+      <div class="story__media" data-reveal>
+        <div class="frame">
+          <img src="assets/img/interior.jpg" alt="VPX Restaurant'ın sıcak, loş iç mekânı" />
+        </div>
+        <div class="story__badge">
+          <span class="story__badge-num">2019</span>
+          <span class="story__badge-txt">'dan beri köz başında</span>
+        </div>
+      </div>
+
+      <div class="story__text">
+        <p class="eyebrow" data-reveal><span class="dot"></span> Hikâyemiz</p>
+        <h2 class="h-section" data-reveal>
+          Her şey <em>doğru ateşle</em> başlar.
+        </h2>
+        <p data-reveal>
+          VPX'te işin sırrı acelesizlikte. Etlerimiz her sabah taze geliyor,
+          köftelerimiz elde yoğruluyor, ekmeklerimiz günlük fırınlanıyor.
+          Sonra hepsini gerçek köz ateşine bırakıyoruz — çünkü o is, o duman,
+          o mühür başka türlü olmuyor.
+        </p>
+        <p data-reveal>
+          Gaziantep'in lezzet kültürüne saygıyla, modern bir burger & grill
+          deneyimi sunuyoruz. Sade malzeme, dürüst pişirme, dolu dolu tabaklar.
+        </p>
+        <ul class="story__stats" data-reveal>
+          <li><strong>%100</strong><span>Dana eti</span></li>
+          <li><strong>Günlük</strong><span>Taze ekmek</span></li>
+          <li><strong>Köz</strong><span>Gerçek ateş</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SIGNATURE MENU ============ -->
+    <section class="menu" id="menu">
+      <div class="menu__head">
+        <p class="eyebrow" data-reveal><span class="dot"></span> İmza Lezzetler</p>
+        <h2 class="h-section h-section--center" data-reveal>
+          Közden tabağa<br /><em>en sevilenler</em>
+        </h2>
+        <p class="menu__lead" data-reveal>
+          Her biri kendi karakterinde. Hepsi aynı ateşten.
+        </p>
+      </div>
+
+      <div class="menu__grid" id="menuGrid">
+        <!-- 1 -->
+        <article class="dish" data-tilt data-reveal>
+          <div class="dish__img"><img src="assets/img/burger-classic.jpg" alt="VPX Klasik Burger" loading="lazy" /></div>
+          <div class="dish__body">
+            <div class="dish__top">
+              <h3>VPX Klasik Burger</h3>
+              <span class="dish__price">360₺</span>
+            </div>
+            <p>Dana köftesi, cheddar, marul, domates, özel sos ve kızarmış brioche ekmek.</p>
+            <a href="#reserve" class="dish__cta">Rezervasyon <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <!-- 2 -->
+        <article class="dish" data-tilt data-reveal>
+          <div class="dish__img"><img src="assets/img/burger-bbq.jpg" alt="Ateş BBQ Royale" loading="lazy" /></div>
+          <div class="dish__body">
+            <div class="dish__top">
+              <h3>Ateş BBQ Royale</h3>
+              <span class="dish__price">460₺</span>
+            </div>
+            <p>Çift köfte, BBQ sos, çıtır soğan halkası, jalapeño ve pepper jack peyniri.</p>
+            <a href="#reserve" class="dish__cta">Rezervasyon <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <!-- 3 -->
+        <article class="dish" data-tilt data-reveal>
+          <div class="dish__img"><img src="assets/img/burger-truffle.jpg" alt="Trüf Burger" loading="lazy" /></div>
+          <div class="dish__body">
+            <div class="dish__top">
+              <h3>Trüf Burger</h3>
+              <span class="dish__price">520₺</span>
+            </div>
+            <p>Angus köfte, trüf aioli, karamelize soğan, sote mantar ve taze roka.</p>
+            <a href="#reserve" class="dish__cta">Rezervasyon <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <!-- 4 -->
+        <article class="dish" data-tilt data-reveal>
+          <div class="dish__img"><img src="assets/img/burger-chicken.jpg" alt="Smoky Tavuk Burger" loading="lazy" /></div>
+          <div class="dish__body">
+            <div class="dish__top">
+              <h3>Smoky Tavuk Burger</h3>
+              <span class="dish__price">380₺</span>
+            </div>
+            <p>Çıtır tavuk göğsü, füme sos, közlenmiş biber ve eriyen cheddar.</p>
+            <a href="#reserve" class="dish__cta">Rezervasyon <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <!-- 5 -->
+        <article class="dish" data-tilt data-reveal>
+          <div class="dish__img"><img src="assets/img/plate-kofte.jpg" alt="Izgara Köfte Tabağı" loading="lazy" /></div>
+          <div class="dish__body">
+            <div class="dish__top">
+              <h3>Izgara Köfte Tabağı</h3>
+              <span class="dish__price">480₺</span>
+            </div>
+            <p>Mangalda köfte, közlenmiş sebze, sıcak lavaş ve ayran.</p>
+            <a href="#reserve" class="dish__cta">Rezervasyon <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <!-- 6 -->
+        <article class="dish" data-tilt data-reveal>
+          <div class="dish__img"><img src="assets/img/wings.jpg" alt="VPX Acılı Kanat" loading="lazy" /></div>
+          <div class="dish__body">
+            <div class="dish__top">
+              <h3>VPX Acılı Kanat <span class="tag">8'li</span></h3>
+              <span class="dish__price">320₺</span>
+            </div>
+            <p>Baharatlı çıtır kanat, acı biber glazür ve ranch sos.</p>
+            <a href="#reserve" class="dish__cta">Rezervasyon <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu__more" data-reveal>
+        <a href="menu.html" class="btn btn--ghost btn--lg">Tüm Menüyü Aç</a>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" id="gallery">
+      <div class="gallery__head">
+        <p class="eyebrow" data-reveal><span class="dot"></span> Mekândan</p>
+        <h2 class="h-section" data-reveal>Dumanın <em>içinden</em></h2>
+      </div>
+      <div class="gallery__grid">
+        <figure class="g-item g-item--tall" data-reveal><img src="assets/img/grill.jpg" alt="Köz ateşinde pişen köfteler" loading="lazy" /></figure>
+        <figure class="g-item" data-reveal><img src="assets/img/burger-bbq.jpg" alt="BBQ burger yakın çekim" loading="lazy" /></figure>
+        <figure class="g-item" data-reveal><img src="assets/img/interior.jpg" alt="Restoran iç mekânı" loading="lazy" /></figure>
+        <figure class="g-item g-item--wide" data-reveal><img src="assets/img/wings.jpg" alt="Acılı kanatlar" loading="lazy" /></figure>
+      </div>
+    </section>
+
+    <!-- ============ RESERVE ============ -->
+    <section class="reserve" id="reserve">
+      <div class="reserve__bg" aria-hidden="true"><img src="assets/img/grill.jpg" alt="" /></div>
+      <div class="reserve__inner">
+        <div class="reserve__intro">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Rezervasyon</p>
+          <h2 class="h-section" data-reveal>Masanı <em>ayırt</em>, gerisini bize bırak.</h2>
+          <p data-reveal>
+            Formu doldur, bilgilerin tek tıkla WhatsApp'tan bize ulaşsın. En kısa
+            sürede onay için dönüş yapalım.
+          </p>
+          <a href="tel:+905321112233" class="reserve__call" data-reveal>
+            Hemen ara: <strong>0532 111 22 33</strong>
+          </a>
+        </div>
+
+        <form class="reserve__form" id="reserveForm" data-reveal novalidate>
+          <div class="field">
+            <label for="r-name">Ad Soyad</label>
+            <input id="r-name" name="name" type="text" placeholder="Adınız" required />
+          </div>
+          <div class="field field--half">
+            <label for="r-date">Tarih</label>
+            <input id="r-date" name="date" type="date" required />
+          </div>
+          <div class="field field--half">
+            <label for="r-time">Saat</label>
+            <input id="r-time" name="time" type="time" required />
+          </div>
+          <div class="field field--half">
+            <label for="r-guests">Kişi</label>
+            <input id="r-guests" name="guests" type="number" min="1" max="30" value="2" required />
+          </div>
+          <div class="field field--half">
+            <label for="r-phone">Telefon</label>
+            <input id="r-phone" name="phone" type="tel" placeholder="05__ ___ __ __" />
+          </div>
+          <div class="field">
+            <label for="r-note">Not (opsiyonel)</label>
+            <input id="r-note" name="note" type="text" placeholder="Doğum günü, pencere kenarı..." />
+          </div>
+          <button type="submit" class="btn btn--solid btn--block" data-magnetic>
+            <span>WhatsApp ile Gönder</span>
+            <span class="btn__icon" aria-hidden="true">↗</span>
+          </button>
+          <p class="reserve__hint">Gönder'e bastığında bilgilerin WhatsApp'ta hazır mesaj olarak açılır.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="visit" id="visit">
+      <div class="visit__info">
+        <p class="eyebrow" data-reveal><span class="dot"></span> Bizi Ziyaret Et</p>
+        <h2 class="h-section" data-reveal>Gaziantep<br /><em>Şehitkamil</em></h2>
+
+        <ul class="visit__list">
+          <li data-reveal>
+            <span class="visit__k">Adres</span>
+            <span class="visit__v">Atatürk Mahallesi, Şehitkamil / Gaziantep</span>
+          </li>
+          <li data-reveal>
+            <span class="visit__k">Çalışma Saatleri</span>
+            <span class="visit__v">Hafta içi 09:00 – 20:00<br />Hafta sonu 10:00 – 22:00</span>
+          </li>
+          <li data-reveal>
+            <span class="visit__k">Telefon</span>
+            <span class="visit__v"><a href="tel:+905321112233">0532 111 22 33</a></span>
+          </li>
+          <li data-reveal>
+            <span class="visit__k">Instagram</span>
+            <span class="visit__v"><a href="https://instagram.com/vpxrestaurant" target="_blank" rel="noopener">@vpxrestaurant</a></span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="visit__map" data-reveal>
+        <iframe
+          title="VPX Restaurant konum haritası"
+          src="https://www.google.com/maps?q=Atat%C3%BCrk%20Mahallesi%20%C5%9Eehitkamil%20Gaziantep&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <a href="#hero" class="footer__logo">
+        <span class="logo-mark">VPX</span><span class="logo-sub">RESTAURANT</span>
+      </a>
+      <nav class="footer__nav" aria-label="Alt menü">
+        <a href="#menu">Menü</a>
+        <a href="#story">Hikâye</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#reserve">Rezervasyon</a>
+        <a href="menu.html">Online Menü</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> VPX Restaurant · Gaziantep Şehitkamil</p>
+      <p>Köz ateşiyle hazırlandı.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky contact -->
+  <div class="sticky-cta">
+    <a href="https://wa.me/905321112233?text=Merhaba%2C%20VPX%20Restaurant%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." class="sticky-cta__btn sticky-cta__btn--wa" target="_blank" rel="noopener" aria-label="WhatsApp ile yaz">
+      <svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.04 3.2c-7.06 0-12.8 5.73-12.8 12.8 0 2.26.6 4.46 1.73 6.4L3.2 28.8l6.57-1.72a12.8 12.8 0 006.27 1.6h.01c7.06 0 12.8-5.74 12.8-12.8 0-3.42-1.33-6.63-3.75-9.05a12.7 12.7 0 00-9.06-3.63zm0 23.3h-.01a10.6 10.6 0 01-5.4-1.48l-.39-.23-4 1.05 1.07-3.9-.25-.4a10.6 10.6 0 01-1.62-5.66c0-5.87 4.78-10.65 10.66-10.65 2.85 0 5.52 1.11 7.53 3.12a10.6 10.6 0 013.12 7.54c0 5.87-4.78 10.65-10.65 10.65zm5.84-7.98c-.32-.16-1.9-.94-2.19-1.04-.29-.11-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.18.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.18-.32-.02-.49.14-.65.15-.14.32-.37.48-.55.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.71-1.72-.98-2.35-.26-.62-.52-.54-.71-.55l-.61-.01c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.63 0 1.55 1.13 3.05 1.29 3.26.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.76.24 1.44.21 1.98.13.6-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37z"/></svg>
+    </a>
+    <a href="tel:+905321112233" class="sticky-cta__btn sticky-cta__btn--call" aria-label="Telefonla ara">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.6.6.6 0 1 .4 1 1V21c0 .6-.4 1-1 1C10.6 22 2 13.4 2 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.3 1l-2.2 2.2z"/></svg>
+    </a>
+  </div>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
